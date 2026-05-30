@@ -1,0 +1,554 @@
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: mps
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: GET https://checkip.amazonaws.com/ "HTTP/1.1 200 "
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+ERROR:asyncio:Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\Python310\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+ERROR:asyncio:Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Program Files\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Program Files\Python310\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:gpt4all._pyllmodel:LLModel.prompt_model -- prompt:
+
+Generate EXACTLY 5 quiz questions about Hashing.
+DO NOT SKIP ANY QUESTION
+FORMAT:
+MCQ1:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+MCQ2:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+TF1:
+QUESTION: <text>
+CORRECT: True/False
+
+TF2:
+QUESTION: <text>
+CORRECT: True/False
+
+OPEN:
+QUESTION: <text>
+EXPECTED_ANSWER: <short>
+
+RULES:
+- No repeated options
+- No extra explanations
+- Each option must be on a new line
+- Follow format exactly
+CONTENT:
+Hash Function
+
+
+Hashes: Summary
+• Map arbitrary large input to fixed-length output
+• Output is deterministic
+• Security properties
+• One way: Given an output y, it is infeasible to find any input x such that H(x) = y.
+• Second preimage resistant: Given an input x, it is infeasible to find another input x' \u2260 
+x such that H(x) = H(x').
+• Collision resistant: It is infeasible to find any pair of inputs x' \u2260 x such that H(x) = 
+H(x’).
+• Randomized output
+• Some hashes are vulnerable to length extension attacks
+• Ha
+
+Hash functions
+• Hash function: h = H(M)
+• M can be of any size 
+• h is always of fixed size 
+• Typically, h << size(M) 
+
+
+===/LLModel.prompt_model -- prompt/===
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:gpt4all._pyllmodel:LLModel.prompt_model -- prompt:
+
+Generate EXACTLY 5 quiz questions about Diffie-Hellman.
+DO NOT SKIP ANY QUESTION
+FORMAT:
+MCQ1:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+MCQ2:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+TF1:
+QUESTION: <text>
+CORRECT: True/False
+
+TF2:
+QUESTION: <text>
+CORRECT: True/False
+
+OPEN:
+QUESTION: <text>
+EXPECTED_ANSWER: <short>
+
+RULES:
+- No repeated options
+- No extra explanations
+- Each option must be on a new line
+- Follow format exactly
+CONTENT:
+Diffie-Hellman: Security
+
+
+The Diffie-Hellman Key Exchange
+• From A’s view
+• \U0001d43e= \U0001d44c!
+"! \U0001d45a\U0001d45c\U0001d451\U0001d45e
+= (\U0001d6fc"" \U0001d45a\U0001d45c\U0001d451\U0001d45e)"! \U0001d45a\U0001d45c\U0001d451\U0001d45e
+= \U0001d6fc"""! \U0001d45a\U0001d45c\U0001d451\U0001d45e
+
+
+Diffie-Hellman Key Exchange
+• Invented by Whitfield Diffie and Martin Hellman in 1976
+• Allows Alice and Bob to exchange a key even with Eve learning it
+• No third party involved
+• After DHKE, a common shared key, \U0001d6fc!!!" is established, it can be 
+used to encrypt message
+• A common shared key is symmetric
+
+
+===/LLModel.prompt_model -- prompt/===
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:gpt4all._pyllmodel:LLModel.prompt_model -- prompt:
+Answer the following question 'Block Ciphers'
+
+ from the below Context:
+Symmetric Block Encryption
+
+
+Block cipher
+• the most commonly used symmetric encryption algorithms
+• input: fixed-size blocks (Typically 64, 128 bit blocks), output: equal 
+size blocks
+• provide secrecy and/or authentication services
+• Data Encryption Standard (DES), triple DES (3DES), and the Advanced 
+Encryption Standard (AES)s
+• Usually employ Feistel structure 
+
+
+2.2 / Symmetric Block Encryption Algorithms\u2003 57
+\u25a0
+\u25a0Mix columns: A substitution that alters each byte in a column as a function 
+of all of the bytes in the column.
+\u25a0
+\u25a0Add round key: A simple bitwise XOR of the current block with a portion 
+of the expanded key.
+4.	 The structure is quite simple. For both encryption and decryption, the cipher 
+begins with an Add Round Key stage, followed by nine rounds that each 
+­includes all four stages, followed by a tenth round of three stages. Figure 2.5 
+depi
+
+68\u2002 \u2002 chapter 2 / Symmetric Encryption and Message Confidentiality
+	 2.5	 Cipher Block Modes of Operation
+A symmetric block cipher processes one block of data at a time. In the case 
+of DES and 3DES, the block length is b = 64 bits; for AES, the block length is 
+b = 128 bits. For longer amounts of plaintext, it is necessary to break the plain-
+text into b-bit blocks (padding the last block if necessary). To apply a block cipher 
+in a variety of applications, five modes of operation have been def
+
+Feistel Cipher Structure
+• most symmetric block ciphers are based on a Feistel Cipher Structure
+• based on the two primitive cryptographic operations
+• substitution (S-box)
+• permutation (P-box)
+• provide confusion and diffusion of message 
+
+
+The AES Cipher - Rijndael 
+• an iterative rather than feistel cipher
+• treats data in 4 groups of 4 bytes
+• operates an entire block in every round
+• designed to be:
+• resistant against known-plaintext attacks
+• speed and code compactness on many CPUs
+• design simplicity
+
+
+Stream Ciphers
+
+
+45
+Part One: Cryptography
+Chapter
+Symmetric Encryption and 
+Message Confidentiality
+2.1	
+Symmetric Encryption Principles
+Cryptography
+Cryptanalysis
+Feistel Cipher Structure
+2.2	
+Symmetric Block Encryption Algorithms
+Data Encryption Standard
+Triple DES
+Advanced Encryption Standard
+2.3	
+Random and Pseudorandom Numbers
+The Use of Random Numbers
+TRNGs, PRNGs, and PRFs
+Algorithm Design
+2.4	
+Stream Ciphers and RC4
+Stream Cipher Structure
+The RC4 Algorithm
+2.5	
+Cipher Block Modes of Operation
+Electroni
+
+Two basic types
+• Block Ciphers 
+• Typically 64, 128 bit blocks
+• A k-bit plaintext block maps to a k-bit ciphertext block 
+• Usually employ Feistel structure 
+• Stream Ciphers
+• A key is used to generate a stream of pseudo-random bits – key stream
+• Just XOR plaintext bits with the key stream for encryption 
+• For decryption generate the key stream and XOR with the ciphertext! 
+
+
+Two basic types
+• Block Ciphers 
+• Typically 64, 128 bit blocks
+• A k-bit plaintext block maps to a k-bit ciphertext block 
+• Usually employ Feistel structure 
+• Stream Ciphers
+• A key is used to generate a stream of pseudo-random bits – key stream
+• Just XOR plaintext bits with the key stream for encryption 
+• For decryption generate the key stream and XOR with the ciphertext! 
+
+
+
+===/LLModel.prompt_model -- prompt/===
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:gpt4all._pyllmodel:LLModel.prompt_model -- prompt:
+
+Generate EXACTLY 5 quiz questions about DES.
+DO NOT SKIP ANY QUESTION
+FORMAT:
+MCQ1:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+MCQ2:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+TF1:
+QUESTION: <text>
+CORRECT: True/False
+
+TF2:
+QUESTION: <text>
+CORRECT: True/False
+
+OPEN:
+QUESTION: <text>
+EXPECTED_ANSWER: <short>
+
+RULES:
+- No repeated options
+- No extra explanations
+- Each option must be on a new line
+- Follow format exactly
+CONTENT:
+DES encryption
+•
+64 bits plaintext
+•
+56 bits effective key length
+
+
+82\u2002 \u2002 chapter 3 / Public-Key Cryptography and Message Authentication
+2.	 The receiver is assured that the message is from the alleged sender. Because 
+no one else knows the secret key, no one else could prepare a message with a 
+proper code.
+3.	 If the message includes a sequence number (such as is used with HDLC and 
+TCP), then the receiver can be assured of the proper sequence, because an 
+attacker cannot successfully alter the sequence number.
+A number of algorithms could be used to generate 
+
+54\u2002 \u2002 chapter 2 / Symmetric Encryption and Message Confidentiality
+Figure 2.3\u2003 Triple DES
+E
+K1
+D
+K2
+E
+K3
+P
+A
+B
+C
+(a) Encryption
+D
+K3
+E
+K2
+D
+K1
+C
+B
+A
+P
+(b) Decryption
+Fortunately, there are a number of alternatives to DES, the most important of 
+which are triple DES and AES, discussed in the remainder of this section.
+Triple DES
+Triple DES (3DES) was first standardized for use in financial applications in ANSI 
+standard X9.17 in 1985. 3DES was incorporated as part of the Data Encryption 
+Standard
+
+===/LLModel.prompt_model -- prompt/===
+INFO:sentence_transformers.SentenceTransformer:Use pytorch device_name: cpu
+INFO:sentence_transformers.SentenceTransformer:Load pretrained SentenceTransformer: all-MiniLM-L12-v2
+INFO:httpx:HTTP Request: GET http://localhost:6333 "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET http://127.0.0.1:7860/gradio_api/startup-events "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: HEAD http://127.0.0.1:7860/ "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: GET https://api.gradio.app/pkg-version "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST http://localhost:6333/collections/network_security_knowledge/points/query "HTTP/1.1 200 OK"
+INFO:gpt4all._pyllmodel:LLModel.prompt_model -- prompt:
+
+Generate EXACTLY 5 quiz questions about Hashing.
+DO NOT SKIP ANY QUESTION
+FORMAT:
+MCQ1:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+MCQ2:
+QUESTION: <text>
+A) <text>
+B) <text>
+C) <text>
+D) <text>
+CORRECT: <A/B/C/D>
+
+TF1:
+QUESTION: <text>
+CORRECT: True/False
+
+TF2:
+QUESTION: <text>
+CORRECT: True/False
+
+OPEN:
+QUESTION: <text>
+EXPECTED_ANSWER: <short>
+
+RULES:
+- No repeated options
+- No extra explanations
+- Each option must be on a new line
+- Follow format exactly
+CONTENT:
+Hash Function
+
+
+Hashes: Summary
+• Map arbitrary large input to fixed-length output
+• Output is deterministic
+• Security properties
+• One way: Given an output y, it is infeasible to find any input x such that H(x) = y.
+• Second preimage resistant: Given an input x, it is infeasible to find another input x' \u2260 
+x such that H(x) = H(x').
+• Collision resistant: It is infeasible to find any pair of inputs x' \u2260 x such that H(x) = 
+H(x’).
+• Randomized output
+• Some hashes are vulnerable to length extension attacks
+• Ha
+
+Hash functions
+• Hash function: h = H(M)
+• M can be of any size 
+• h is always of fixed size 
+• Typically, h << size(M) 
+
+
+===/LLModel.prompt_model -- prompt/===
